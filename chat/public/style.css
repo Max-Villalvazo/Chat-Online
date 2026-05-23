@@ -116,6 +116,29 @@ body {
 .chat-header-title { font-size: 1.1rem; font-weight: 700; color: #e94560; flex: 1; }
 .chat-user-count   { font-size: 0.8rem; color: #888; }
 
+.chat-logout-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid #e94560;
+  background: transparent;
+  color: #e94560;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 12px;
+}
+
+.chat-logout-btn:hover {
+  background: #e94560;
+  color: #fff;
+}
+
+.chat-logout-btn:active {
+  transform: scale(0.95);
+}
+
+
 /* ── Messages ── */
 .chat-messages {
   flex: 1;

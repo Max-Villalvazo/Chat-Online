@@ -18,6 +18,7 @@ app.use(express.static(path.join(__dirname, "public")));
  */
 function sanitize(str) {
   return String(str)
+    .slice(0, 100)
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
@@ -45,7 +46,7 @@ let colorIndex = 0;
 // Mapa de usuarios conectados: socketId -> { username, color }
 const users = {};
 
-// ─── Lógica de Socket.io ──────────────────────────────────────────────────
+// ─── Lógica de Socket.io 
 
 io.on("connection", (socket) => {
   console.log(`Nueva conexión: ${socket.id}`);
@@ -119,6 +120,6 @@ io.on("connection", (socket) => {
 
 const PORT = process.env.PORT || 3000;
 server.listen(PORT, "0.0.0.0", () => {
-  console.log(`\n✅  Servidor corriendo en http://0.0.0.0:${PORT}`);
+  console.log(`\n✅  Servidor corriendo en http://148.213.41.129:${PORT}`);
   console.log(`   Accesible en la red local por IP del equipo servidor\n`);
 });

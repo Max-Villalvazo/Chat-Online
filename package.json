@@ -1,0 +1,15 @@
+{
+  "name": "proyecto-integrado",
+  "version": "1.0.0",
+  "description": "Repositorio unificado para el Chat Online y el Gestor de Tareas de Equipo",
+  "main": "chat/server.js",
+  "scripts": {
+    "start:chat": "node chat/server.js",
+    "start:proyecto": "node proyectoEquipo/serverExpress.js",
+    "start:tareas": "node proyectoEquipo/serverExpress.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}
